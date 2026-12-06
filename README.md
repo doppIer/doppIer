@@ -8,10 +8,6 @@
   Student dev building on AWS and self-hoster
 </p>
 
-### Projects
-
-- **[Study on the Way](https://github.com/doppIer/Study-on-the-way)**: turns lecture-note PDFs into audio podcasts. Serverless on AWS (Lambda, S3, DynamoDB, Bedrock, Polly).
-- **[homelab](https://github.com/doppIer/homelab)**: self-hosted services on an old Dell workstation, Docker + Tailscale, Home Assistant, Jellyfin, Ollama.
 
 ### Tools
 
